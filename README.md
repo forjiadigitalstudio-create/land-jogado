@@ -10,7 +10,17 @@ Página de vendas do produto Hotmart **Jogadô Training — Domine os Dois Pés*
 - Conteúdo: 20 aulas práticas, PDFs complementares, planilhas de treinamento e ferramentas de evolução
 
 ## Arquivos
-- `index.html` — página de vendas exportada em arquivo único, pronta para GitHub Pages ou qualquer hospedagem estática.
+- `index.html` — página de vendas em arquivo único.
+- `videos/` — os vídeos servidos pela própria hospedagem (Hostinger). Não ficam no GitHub, porque são pesados.
+  - `vsl-jogado.mp4` — VSL de 50s, logo abaixo do título
+  - `salto-vertical.mp4`, `crossover.mp4`, `finta.mp4` — demonstrações da seção "Treino de verdade"
+- `.htaccess` — cache dos vídeos na Hostinger.
+
+## Subir na Hostinger
+1. hPanel → Arquivos → Gerenciador de Arquivos → pasta do site (ex.: `public_html` ou a pasta do subdomínio).
+2. Envie `index.html` e `.htaccess`.
+3. Crie a pasta `videos` e envie os 4 MP4 com os nomes acima.
+4. Abra o site no celular e confira o VSL e as 3 demonstrações.
 
 ## Publicação sugerida
 1. Criar um repositório no GitHub, por exemplo `jogado-training`.

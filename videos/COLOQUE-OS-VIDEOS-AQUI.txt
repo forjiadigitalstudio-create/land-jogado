@@ -1,0 +1,6 @@
+Coloque nesta pasta os 4 vídeos, com estes nomes exatos (tudo minúsculo):
+
+vsl-jogado.mp4      -> o VSL de 50s (exporte do Descript em MP4)
+salto-vertical.mp4  -> salto_vertical-9x16.mp4 do Drive
+crossover.mp4       -> crossover_vertical-9x16.mp4 do Drive
+finta.mp4           -> finta_vertical-9x16.mp4 do Drive

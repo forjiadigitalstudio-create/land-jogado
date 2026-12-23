@@ -1,0 +1,6 @@
+# Cache dos vídeos por 30 dias (deixa a página mais rápida para quem volta)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType video/mp4 "access plus 30 days"
+</IfModule>
+AddType video/mp4 .mp4
