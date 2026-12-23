@@ -267,7 +267,7 @@ footer a{color:var(--gold2)}
             </div>
           </div>
         </div>
-        <aside class="jt-media" aria-label="Demonstração do treinamento"><span class="eyebrow">Treino real</span><h3>Veja o método em movimento</h3><div class="jt-screen"><button class="jt-play" type="button" data-video="1om0KJz31zxGUtF6HH39HeeAldklRGuvh" aria-label="Assistir finta"><span aria-hidden="true">▶</span> Assistir demonstração</button></div><p>Conheça uma demonstração do acervo do Jogado Training.</p><a class="jt-link" href="#treinos-reais">Explore mais exercícios ↓</a></aside>
+        <aside class="jt-media" aria-label="Vídeo de apresentação"><span class="eyebrow">Conheça o método</span><h3>Pare de depender de um pé só</h3><div class="jt-screen"><button class="jt-play" type="button" id="vsl-play">▶ Assistir apresentação · 50s</button></div><p>Treinos reais. Técnica, potência e coordenação.</p><a class="jt-link" href="https://share.descript.com/view/ZkOQhYHkzdX" target="_blank" rel="noopener">Abrir vídeo em outra janela</a></aside>
       </div>
     </div>
     <div class="stat-strip">
@@ -548,5 +548,5 @@ footer a{color:var(--gold2)}
   });
 })();
 </script>
-<script>document.querySelectorAll('.jt-play').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://drive.google.com/file/d/'+b.dataset.video+'/preview';f.title=b.getAttribute('aria-label');f.allow='fullscreen';f.allowFullscreen=true;b.parentNode.replaceChildren(f);});});</script></body>
+<script>document.querySelectorAll('.jt-play').forEach(function(b){b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://drive.google.com/file/d/'+b.dataset.video+'/preview';f.title=b.getAttribute('aria-label');f.allow='fullscreen';f.allowFullscreen=true;b.parentNode.replaceChildren(f);});});</script><script>document.getElementById('vsl-play').addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://share.descript.com/embed/ZkOQhYHkzdX';f.title='Jogado Training — apresentação';f.allow='fullscreen; autoplay';f.allowFullscreen=true;this.parentNode.replaceChildren(f);});</script></body>
 </html>
