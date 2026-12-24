@@ -261,7 +261,7 @@ footer a{color:var(--gold2)}
           <h1>Domine<br><span class="gold">os dois</span> <span class="outline">pés</span></h1>
           <div class="vsl-card" aria-label="Vídeo de apresentação do treinamento">
             <div class="vsl-screen">
-              <video id="heroVsl" src="videos/vsl-jogado.mp4" autoplay muted playsinline controls preload="metadata" width="1920" height="1080" aria-label="Apresentação do Jogadô Training"></video>
+              <video id="heroVsl" data-src="videos/vsl-jogado.mp4" poster="videos/vsl-capa.jpg" muted playsinline controls preload="none" width="1920" height="1080" aria-label="Apresentação do Jogadô Training"></video>
               <button id="vslSound" type="button" class="vsl-sound">🔊 Ativar som e assistir do início</button>
               <p id="vslError" class="vsl-error" hidden>Não foi possível carregar o vídeo. <button type="button" id="vslRetry">Tentar novamente</button></p>
             </div>
@@ -573,7 +573,10 @@ footer a{color:var(--gold2)}
   video.addEventListener('error',function(){error.hidden=false;sound.hidden=true;});
   video.addEventListener('loadedmetadata',function(){error.hidden=true;syncSound();});
   retry.addEventListener('click',function(){error.hidden=true;video.load();tryPlay();});
-  tryPlay();
+  // Lazy loading: o VSL só começa a baixar depois que o resto da página carregou
+  function startVsl(){ if(video.dataset.src && !video.getAttribute('src')){ video.src=video.dataset.src; video.preload='auto'; } tryPlay(); }
+  video.addEventListener('play',function(){ if(!video.getAttribute('src')) startVsl(); });
+  if(document.readyState==='complete') startVsl(); else window.addEventListener('load',startVsl);
 })();
 </script><script>
 document.querySelectorAll('.jt-play[data-src]').forEach(function(b){b.addEventListener('click',function(){
