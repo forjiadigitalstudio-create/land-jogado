@@ -238,6 +238,13 @@ footer a{color:var(--gold2)}
 /* V5: demonstrações centralizadas no card */
 .jt-gallery .jt-screen{margin:0 auto;width:100%;max-width:300px;max-height:none}
 .jt-gallery .jt-media{text-align:center}.jt-gallery .jt-media .eyebrow{justify-content:center}
+/* V7: página que vende */
+.trust-line{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:18px 0 0;padding:0;font-size:.88rem;color:var(--muted)}
+.trust-line li::before{content:"✓ ";color:var(--gold);font-weight:800}
+.cta-inline{margin-top:28px;text-align:center}
+.offer-stack{list-style:none;margin:14px 0 4px;padding:0;display:grid;gap:8px;text-align:left}
+.offer-stack li{padding-left:26px;position:relative;font-size:.95rem}
+.offer-stack li::before{content:"✓";position:absolute;left:0;color:var(--gold);font-weight:800}
 </style>
 </head>
 <body>
@@ -257,7 +264,7 @@ footer a{color:var(--gold2)}
     <div class="wrap">
       <div class="hero-grid">
         <div>
-          <span class="eyebrow">Treinamento completo de futebol</span>
+          <span class="eyebrow">Para quem joga várzea e futebol amador</span>
           <h1>Domine<br><span class="gold">os dois</span> <span class="outline">pés</span></h1>
           <div class="vsl-card" aria-label="Vídeo de apresentação do treinamento">
             <div class="vsl-screen">
@@ -266,20 +273,21 @@ footer a{color:var(--gold2)}
               <p id="vslError" class="vsl-error" hidden>Não foi possível carregar o vídeo. <button type="button" id="vslRetry">Tentar novamente</button></p>
             </div>
           </div>
-          <p class="hero-sub"><b>Você ainda depende do seu pé dominante para jogar?</b> Desenvolva o pé não dominante com um método prático e progressivo — e ganhe confiança, liberdade e imprevisibilidade dentro de campo.</p>
+          <p class="hero-sub"><b>Chega de depender de um pé só.</b> Treine o pé não dominante com 20 aulas práticas, passo a passo, e volte a ter as duas saídas em campo: passar, driblar e finalizar para os dois lados.</p>
           <ul class="checks">
             <li><span><b>20 aulas práticas</b> com exercícios demonstrativos</span></li>
             <li><span><b>PDFs e planilhas</b> para organizar e acompanhar sua evolução</span></li>
             <li><span><b>Acesso vitalício</b> na Hotmart, em qualquer dispositivo</span></li>
           </ul>
           <div class="hero-actions">
-            <a class="btn" href="https://pay.hotmart.com/W108827501E?sck=HOTMART_PRODUCT_PAGE&off=6hcez7ju&hotfeature=32" target="_blank" rel="noopener"><span>Começar agora<small>Pagamento seguro pela Hotmart</small></span></a>
+            <a class="btn" href="https://pay.hotmart.com/W108827501E?sck=HOTMART_PRODUCT_PAGE&off=6hcez7ju&hotfeature=32" target="_blank" rel="noopener"><span>Quero dominar os dois pés<small>Acesso imediato após a confirmação</small></span></a>
             <div class="price-teaser">
               <div class="from">Investimento único</div>
               <div class="val">R$ 57,00</div>
               <div class="alt">ou 12x de R$ 5,89 no cartão</div>
             </div>
           </div>
+          <ul class="trust-line"><li>Garantia de 7 dias</li><li>Pagamento único, sem mensalidade</li><li>Pix, cartão ou boleto</li></ul>
         </div>
         
       </div>
@@ -312,6 +320,35 @@ footer a{color:var(--gold2)}
           <div class="situation"><span class="x">✕</span><p><b>Treina sem estrutura</b>, repete o que já sabe e o pé não dominante continua parado.</p></div>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- ANTES E DEPOIS -->
+  <section class="compare">
+    <div class="wrap">
+      <span class="eyebrow">A diferença em campo</span>
+      <h2 style="margin:12px 0 14px">Um pé só <em>ou os dois?</em></h2>
+      <div class="audience-grid">
+        <div class="aud no">
+          <h3>Jogando com um pé só</h3>
+          <ul>
+            <li><span>Sempre ajeita o corpo antes de passar ou chutar</span></li>
+            <li><span>O marcador fecha o seu lado bom e a jogada morre</span></li>
+            <li><span>Foge da bola que cai no pé ruim</span></li>
+            <li><span>Perde o tempo da jogada e o ângulo do chute</span></li>
+          </ul>
+        </div>
+        <div class="aud yes">
+          <h3>Jogando com os dois pés</h3>
+          <ul>
+            <li><span>Resolve de primeira, do lado que a bola chegar</span></li>
+            <li><span>O marcador não sabe para onde você vai</span></li>
+            <li><span>Recebe dos dois lados do campo sem medo</span></li>
+            <li><span>Ganha tempo e mais opções de passe e finalização</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="cta-inline"><a class="btn" href="https://pay.hotmart.com/W108827501E?sck=HOTMART_PRODUCT_PAGE&off=6hcez7ju&hotfeature=32" target="_blank" rel="noopener"><span>Quero treinar os dois pés<small>R$ 57,00 ou 12x de R$ 5,89</small></span></a></div>
     </div>
   </section>
 
@@ -374,6 +411,7 @@ footer a{color:var(--gold2)}
         </article>
       </div>
       <p class="method-note">Você assiste às aulas demonstrativas, replica os exercícios no campo, na quadra ou no quintal e registra a evolução nas planilhas que acompanham o treinamento.</p>
+      <div class="cta-inline"><a class="btn" href="https://pay.hotmart.com/W108827501E?sck=HOTMART_PRODUCT_PAGE&off=6hcez7ju&hotfeature=32" target="_blank" rel="noopener"><span>Começar o método agora<small>Garantia de 7 dias pela Hotmart</small></span></a></div>
     </div>
   </section>
 
@@ -458,7 +496,13 @@ footer a{color:var(--gold2)}
       </figure>
       <div class="price-card">
         <div class="prod">Jogadô Training <span>— Domine os Dois Pés</span></div>
-        <p class="micro" style="margin:6px 0 0">20 aulas práticas + PDFs + planilhas · acesso vitalício</p>
+        <ul class="offer-stack">
+          <li>20 aulas práticas com exercícios demonstrativos</li>
+          <li>Materiais complementares em PDF</li>
+          <li>Planilhas para acompanhar sua evolução</li>
+          <li>Acesso vitalício no celular, tablet ou computador</li>
+          <li>Garantia de 7 dias pela Hotmart</li>
+        </ul>
         <div class="price-main"><span class="cur">R$</span><span class="val">57,00</span><span class="once">à vista</span></div>
         <p class="price-alt">ou <b>12x de R$ 5,89</b> no cartão de crédito (total de R$ 70,68)</p>
         <a class="btn" href="https://pay.hotmart.com/W108827501E?sck=HOTMART_PRODUCT_PAGE&off=6hcez7ju&hotfeature=32" target="_blank" rel="noopener"><span>Quero dominar os dois pés<small>Acesso imediato após a confirmação</small></span></a>
