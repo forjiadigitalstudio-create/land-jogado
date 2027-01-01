@@ -1,6 +1,6 @@
-Coloque nesta pasta os 4 vídeos, com estes nomes exatos (tudo minúsculo):
+Coloque nesta pasta os 4 vídeos novos, com os nomes exatamente como vieram (maiúsculas e hífens iguais):
 
-vsl-jogado.mp4      -> o VSL de 50s (exporte do Descript em MP4)
-salto-vertical.mp4  -> salto_vertical-9x16.mp4 do Drive
-crossover.mp4       -> crossover_vertical-9x16.mp4 do Drive
-finta.mp4           -> finta_vertical-9x16.mp4 do Drive
+Jogado-Hero-16x9.mp4                  -> vídeo de abertura, logo abaixo do título
+Jogado-Video1-Ambidestria.mp4         -> card "Toque com os dois pés"
+Jogado-Video2-Agilidade-Circuito.mp4  -> card "Circuito de agilidade"
+Jogado-Video3-Pliometria-Forca.mp4    -> card "Pliometria e força"

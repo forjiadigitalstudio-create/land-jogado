@@ -261,7 +261,7 @@ footer a{color:var(--gold2)}
           <h1>Domine<br><span class="gold">os dois</span> <span class="outline">pés</span></h1>
           <div class="vsl-card" aria-label="Vídeo de apresentação do treinamento">
             <div class="vsl-screen">
-              <video id="heroVsl" data-src="videos/vsl-jogado.mp4" poster="videos/vsl-capa.jpg" muted playsinline controls preload="none" width="1920" height="1080" aria-label="Apresentação do Jogadô Training"></video>
+              <video id="heroVsl" data-src="videos/Jogado-Hero-16x9.mp4" data-sem-som muted loop playsinline controls preload="none" width="1920" height="1080" aria-label="Abertura do Jogadô Training"></video>
               <button id="vslSound" type="button" class="vsl-sound">🔊 Ativar som e assistir do início</button>
               <p id="vslError" class="vsl-error" hidden>Não foi possível carregar o vídeo. <button type="button" id="vslRetry">Tentar novamente</button></p>
             </div>
@@ -294,7 +294,7 @@ footer a{color:var(--gold2)}
     </div>
   </section>
 
-  <section id="treinos-reais"><div class="wrap"><span class="eyebrow">Demonstrações do criador</span><h2>Treino de verdade. <em>Dentro de campo.</em></h2><p class="lead">Conheça exemplos do acervo de treinamento do Jogado Training.</p><div class="jt-gallery"><article class="jt-media"><span class="eyebrow">Potência</span><h3>Salto vertical</h3><div class="jt-screen"><button class="jt-play" type="button" data-src="videos/salto-vertical.mp4" aria-label="Assistir Salto vertical"><span aria-hidden="true">▶</span> Assistir demonstração</button></div></article><article class="jt-media"><span class="eyebrow">Agilidade</span><h3>Crossover</h3><div class="jt-screen"><button class="jt-play" type="button" data-src="videos/crossover.mp4" aria-label="Assistir Crossover"><span aria-hidden="true">▶</span> Assistir demonstração</button></div></article><article class="jt-media"><span class="eyebrow">Técnica</span><h3>Finta</h3><div class="jt-screen"><button class="jt-play" type="button" data-src="videos/finta.mp4" aria-label="Assistir Finta"><span aria-hidden="true">▶</span> Assistir demonstração</button></div></article></div><p class="micro">Demonstrações de exercícios, não depoimentos ou garantia de resultados.</p><a class="btn" href="#preco">Conhecer o treinamento completo</a> <a class="jt-link" href="https://www.instagram.com/jogadotraining/" target="_blank" rel="noopener">@jogadotraining</a></div></section><!-- DOR -->
+  <section id="treinos-reais"><div class="wrap"><span class="eyebrow">Demonstrações do criador</span><h2>Treino de verdade. <em>Dentro de campo.</em></h2><p class="lead">Conheça exemplos do acervo de treinamento do Jogado Training.</p><div class="jt-gallery"><article class="jt-media"><span class="eyebrow">Ambidestria</span><h3>Toque com os dois pés</h3><div class="jt-screen"><button class="jt-play" type="button" data-src="videos/Jogado-Video1-Ambidestria.mp4" aria-label="Assistir Toque com os dois pés"><span aria-hidden="true">▶</span> Assistir demonstração</button></div></article><article class="jt-media"><span class="eyebrow">Agilidade</span><h3>Circuito de agilidade</h3><div class="jt-screen"><button class="jt-play" type="button" data-src="videos/Jogado-Video2-Agilidade-Circuito.mp4" aria-label="Assistir Circuito de agilidade"><span aria-hidden="true">▶</span> Assistir demonstração</button></div></article><article class="jt-media"><span class="eyebrow">Potência</span><h3>Pliometria e força</h3><div class="jt-screen"><button class="jt-play" type="button" data-src="videos/Jogado-Video3-Pliometria-Forca.mp4" aria-label="Assistir Pliometria e força"><span aria-hidden="true">▶</span> Assistir demonstração</button></div></article></div><p class="micro">Demonstrações de exercícios, não depoimentos ou garantia de resultados.</p><a class="btn" href="#preco">Conhecer o treinamento completo</a> <a class="jt-link" href="https://www.instagram.com/jogadotraining/" target="_blank" rel="noopener">@jogadotraining</a></div></section><!-- DOR -->
   <section class="pain">
     <div class="wrap pain-grid">
       <figure class="pain-photo" style="margin:0">
@@ -567,7 +567,7 @@ footer a{color:var(--gold2)}
   const video=document.getElementById('heroVsl'), sound=document.getElementById('vslSound'), error=document.getElementById('vslError'), retry=document.getElementById('vslRetry');
   video.muted=true; video.defaultMuted=true;
   function tryPlay(){video.play().catch(function(){ /* Native controls remain available when autoplay is blocked. */ });}
-  function syncSound(){sound.hidden=!video.muted;}
+  function syncSound(){sound.hidden=video.hasAttribute('data-sem-som')||!video.muted;}
   sound.addEventListener('click',function(){video.currentTime=0;video.muted=false;video.volume=1;tryPlay();syncSound();});
   video.addEventListener('volumechange',syncSound);
   video.addEventListener('error',function(){error.hidden=false;sound.hidden=true;});
